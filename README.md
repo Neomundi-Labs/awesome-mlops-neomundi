@@ -54,6 +54,7 @@ MLOps stands at the intersection of machine learning, DevOps, and data engineeri
 - [WhyLabs](https://whylabs.ai/) – Observability for ML models and data.
 - [Arize AI](https://arize.com/) – ML performance and drift monitoring platform.
 - [Fiddler AI](https://www.fiddler.ai/) – Explainable AI and monitoring for production ML models.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) — Connectors for measuring AI application and agent outputs and retaining measurement evidence. Live measurements use the NeoMundi API.
 
 ## Model Governance & Fairness
 
